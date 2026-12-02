@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<ItemGroup>
+		<ProjectReference Include="..\SunriseHostel.Application\SunriseHostel.Application.csproj" />
+		<ProjectReference Include="..\SunriseHostel.Domain\SunriseHostel.Domain.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Azure.Identity" Version="1.21.0" />
+		<PackageReference Include="Microsoft.Agents.AI.AzureAI" Version="1.0.0-rc5" />
+		<PackageReference Include="ModelContextProtocol" Version="2.4.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\data\guests-bookings.json" Link="Data\guests-bookings.json" CopyToOutputDirectory="PreserveNewest" />
+
+		<None Include="..\..\data\menu.json" Link="Data/menu.json" CopyToOutputDirectory="PreserveNewest" />
+
+		<None Include="..\..\data\kitchen-hours.json" Link="Data/kitchen-hours.json" CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+</Project>

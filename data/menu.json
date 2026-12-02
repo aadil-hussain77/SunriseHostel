@@ -1,0 +1,51 @@
+[
+  {
+    "itemId": "veg-sandwich",
+    "name": "Vegetable Sandwich",
+    "price": 7.5,
+    "allergens": [ "gluten", "dairy" ],
+    "stock": 12
+  },
+  {
+    "itemId": "coffee",
+    "name": "Fresh Coffee",
+    "price": 3.0,
+    "allergens": [],
+    "stock": 25
+  },
+  {
+    "itemId": "chicken-wrap",
+    "name": "Chicken Wrap",
+    "price": 9.5,
+    "allergens": [ "gluten", "dairy" ],
+    "stock": 8
+  },
+  {
+    "itemId": "fruit-bowl",
+    "name": "Seasonal Fruit Bowl",
+    "price": 6.0,
+    "allergens": [],
+    "stock": 10
+  },
+  {
+    "itemId": "peanut-cookie",
+    "name": "Peanut Cookie",
+    "price": 4.0,
+    "allergens": [ "peanuts", "gluten", "dairy" ],
+    "stock": 6
+  },
+  {
+    "itemId": "vegan-pasta",
+    "name": "Vegan Tomato Pasta",
+    "price": 11.0,
+    "allergens": [ "gluten" ],
+    "stock": 0
+  },
+  {
+    "itemId": "orange-juice",
+    "name": "Fresh Orange Juice",
+    "price": 4.5,
+    "allergens": [],
+    "stock": 15
+  }
+]

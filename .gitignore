@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+appsettings.Local.json
+appsettings.*.Local.json
+.env
+*.pfx
+.idea/
+.vscode/
+artifacts/
+traces/
+n8n/credentials/

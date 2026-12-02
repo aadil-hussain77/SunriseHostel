@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\SunriseHostel.Infrastructure\SunriseHostel.Infrastructure.csproj" />
+    <ProjectReference Include="..\SunriseHostel.Domain\SunriseHostel.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
+  </ItemGroup>
+
+	<ItemGroup>
+		<None Include="..\..\data\guests-bookings.json"
+			  Link="Data\guests-bookings.json"
+			  CopyToOutputDirectory="PreserveNewest" />
+
+		<None Include="..\..\data\menu.json"
+			  Link="Data\menu.json"
+			  CopyToOutputDirectory="PreserveNewest" />
+
+		<None Include="..\..\data\kitchen-hours.json"
+			  Link="Data\kitchen-hours.json"
+			  CopyToOutputDirectory="PreserveNewest" />
+	</ItemGroup>
+	
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,42 @@
+[
+  {
+    "guestId": "guest-305",
+    "name": "Jordan Lee",
+    "room": "305",
+    "checkInDate": "2026-11-30",
+    "checkOutDate": "2026-12-05",
+    "status": "checked-in"
+  },
+  {
+    "guestId": "guest-204",
+    "name": "Casey Morgan",
+    "room": "204",
+    "checkInDate": "2026-12-05",
+    "checkOutDate": "2026-12-08",
+    "status": "booked"
+  },
+  {
+    "guestId": "guest-118",
+    "name": "Riley Chen",
+    "room": "118",
+    "checkInDate": "2026-11-20",
+    "checkOutDate": "2026-11-24",
+    "status": "checked-out"
+  },
+  {
+    "guestId": "guest-410",
+    "name": "Alex Rivera",
+    "room": "410",
+    "checkInDate": "2026-12-04",
+    "checkOutDate": "2026-12-06",
+    "status": "booked"
+  },
+  {
+    "guestId": "guest-221",
+    "name": "Sam Patel",
+    "room": "221",
+    "checkInDate": "2026-12-01",
+    "checkOutDate": "2026-12-04",
+    "status": "checked-in"
+  }
+]

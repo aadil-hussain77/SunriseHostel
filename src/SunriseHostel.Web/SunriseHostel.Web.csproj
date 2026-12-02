@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>f84564d9-e6d9-4fa5-b0e0-f2985ab0468b</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.13" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SunriseHostel.Infrastructure\SunriseHostel.Infrastructure.csproj" />
+    <ProjectReference Include="..\SunriseHostel.Domain\SunriseHostel.Domain.csproj" />
+    <ProjectReference Include="..\SunriseHostel.Application\SunriseHostel.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Link="README.md" />
+  </ItemGroup>
+
+</Project>

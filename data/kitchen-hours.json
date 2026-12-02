@@ -1,0 +1,17 @@
+[
+  {
+    "meal": "Breakfast",
+    "opensAt": "07:00",
+    "closesAt": "10:30"
+  },
+  {
+    "meal": "Lunch",
+    "opensAt": "11:00",
+    "closesAt": "15:00"
+  },
+  {
+    "meal": "Dinner",
+    "opensAt": "18:00",
+    "closesAt": "22:00"
+  }
+]

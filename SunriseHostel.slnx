@@ -1,0 +1,28 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+  </Folder>
+  <Folder Name="/data/">
+    <File Path="data/guests-bookings.json" />
+    <File Path="data/kitchen-hours.json" />
+    <File Path="data/menu.json" />
+  </Folder>
+  <Folder Name="/docs/">
+    <File Path="DesignNote.md" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SunriseHostel.Application/SunriseHostel.Application.csproj" />
+    <Project Path="src/SunriseHostel.Domain/SunriseHostel.Domain.csproj" />
+    <Project Path="src/SunriseHostel.Infrastructure/SunriseHostel.Infrastructure.csproj" />
+    <Project Path="src/SunriseHostel.McpServer/SunriseHostel.McpServer.csproj" />
+    <Project Path="src/SunriseHostel.Web/SunriseHostel.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SunriseHostel.ContractTests/SunriseHostel.ContractTests.csproj" />
+    <Project Path="tests/SunriseHostel.IntegrationTests/SunriseHostel.IntegrationTests.csproj" />
+    <Project Path="tests/SunriseHostel.UnitTests/SunriseHostel.UnitTests.csproj" />
+  </Folder>
+</Solution>
