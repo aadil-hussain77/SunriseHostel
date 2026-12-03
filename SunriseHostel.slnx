@@ -1,7 +1,7 @@
 <Solution>
   <Folder Name="/n8nWorkflow/">
-    <File Path="../../../Downloads/README_ShopNow_Smart_Incident_Response_Agent.md" />
-    <File Path="../../../Downloads/ShopNow - Smart Incident Response Agent.json" />
+    <File Path="n8n/README_ShopNow_Smart_Incident_Response_Agent.md" />
+    <File Path="n8n/ShopNow - Smart Incident Response Agent.json" />
   </Folder>
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
