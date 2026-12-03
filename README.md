@@ -2,6 +2,10 @@
 
 SunriseHostel is a .NET 10 hostel concierge application. It provides booking assistance, kitchen/menu information, food-order validation, human approval workflows, an MCP server, and a Foundry-backed orchestrator.
 
+### Demo Video Link
+
+https://nagarro-my.sharepoint.com/:v:/p/aadil_hussain/IQCDh7Jg-OtvSofxENZ6O-bGAbbtrKbzIsB90Te2u4sKR3Y?e=1UIpFB
+
 The current implementation is intentionally lightweight and local-only:
 
 - JSON files provide mock booking, menu, and kitchen-hours data.
